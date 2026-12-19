@@ -1,0 +1,182 @@
+[
+  {
+    "title": "Healthy Golden Retriever Puppy - KCI Line",
+    "category": "dog", "breed": "Golden Retriever", "age_months": 3, "gender": "male",
+    "price": 22000, "purpose": "sale",
+    "description": "Adorable Golden Retriever male puppy from champion bloodline. Fully vaccinated, dewormed and vet-checked. Very friendly with kids and other pets. Comes with food starter kit and health record book.",
+    "vaccinated": true, "certified": true,
+    "state": "Maharashtra", "city": "Mumbai",
+    "seller_name": "Sunrise Kennels", "seller_phone": "+91 98200 12345",
+    "image": "/pets/dog-1.jpg", "created_at": "2026-12-14T10:30:00"
+  },
+  {
+    "title": "Indie Puppy for Adoption - Rescue Litter",
+    "category": "dog", "breed": "Indie (Desi)", "age_months": 4, "gender": "female",
+    "price": 0, "purpose": "adoption",
+    "description": "Sweet rescued Indie puppy looking for a forever home. Spayed, vaccinated and house-trained basics. Great guard instincts and extremely loyal. Adoption includes free first vet visit voucher.",
+    "vaccinated": true, "certified": false,
+    "state": "Karnataka", "city": "Bengaluru",
+    "seller_name": "Paws of Hope Rescue", "seller_phone": "+91 99000 45678",
+    "image": "/pets/dog-2.jpg", "created_at": "2026-12-13T18:05:00"
+  },
+  {
+    "title": "German Shepherd - Working Line, 5 Months",
+    "category": "dog", "breed": "German Shepherd", "age_months": 5, "gender": "male",
+    "price": 28000, "purpose": "sale",
+    "description": "Strong working-line GSD with excellent hip scores in pedigree. Basic obedience started. Ideal for families wanting a protective companion. KCI papers available.",
+    "vaccinated": true, "certified": true,
+    "state": "Delhi", "city": "New Delhi",
+    "seller_name": "Delhi Guard Dogs", "seller_phone": "+91 98110 22334",
+    "image": "/pets/dog-3.jpg", "created_at": "2026-12-12T09:15:00"
+  },
+  {
+    "title": "Shih Tzu Female Puppy - Show Quality",
+    "category": "dog", "breed": "Shih Tzu", "age_months": 3, "gender": "female",
+    "price": 35000, "purpose": "sale",
+    "description": "Beautiful Shih Tzu female with lush double coat. Small size, potter quality. Both parents available for viewing. Fully weaned and litter trained.",
+    "vaccinated": true, "certified": true,
+    "state": "Punjab", "city": "Ludhiana",
+    "seller_name": "Royal Tzu Kennel", "seller_phone": "+91 98760 98765",
+    "image": "/pets/dog-4.jpg", "created_at": "2026-12-11T14:40:00"
+  },
+  {
+    "title": "Labrador Retriever - English Line Male",
+    "category": "dog", "breed": "Labrador Retriever", "age_months": 6, "gender": "male",
+    "price": 15000, "purpose": "sale",
+    "description": "Chunky English-line Labrador male. Extremely calm temperament, perfect first family dog. Vaccination complete up to date. Microchipped.",
+    "vaccinated": true, "certified": false,
+    "state": "Tamil Nadu", "city": "Chennai",
+    "seller_name": "Chennai Pet House", "seller_phone": "+91 94440 11223",
+    "image": "/pets/dog-5.jpg", "created_at": "2026-12-10T11:20:00"
+  },
+  {
+    "title": "Beagle Pair - Tricolor, Excellent Health",
+    "category": "dog", "breed": "Beagle", "age_months": 8, "gender": "male",
+    "price": 26000, "purpose": "sale",
+    "description": "Energetic tricolor Beagle with superb scent drive. Vaccinated and vet certified. Loves long walks and kids.Pedigree certificates included.",
+    "vaccinated": true, "certified": true,
+    "state": "Gujarat", "city": "Ahmedabad",
+    "seller_name": "Sabarmati Kennels", "seller_phone": "+91 97250 67890",
+    "image": "/pets/dog-6.jpg", "created_at": "2026-12-09T16:00:00"
+  },
+  {
+    "title": "Persian Cat Kitten - White, Blue Eyes",
+    "category": "cat", "breed": "Persian", "age_months": 3, "gender": "female",
+    "price": 18000, "purpose": "sale",
+    "description": "Stunning white Persian kitten with deep blue eyes and flat face. Litter trained, eating Royal Canin kitten food. Comes with grooming kit.",
+    "vaccinated": true, "certified": true,
+    "state": "West Bengal", "city": "Kolkata",
+    "seller_name": "Bengal Cattery", "seller_phone": "+91 98300 33445",
+    "image": "/pets/cat-1.jpg", "created_at": "2026-12-14T08:45:00"
+  },
+  {
+    "title": "Indie Kitten Litter - Free Adoption",
+    "category": "cat", "breed": "Indie (Desi)", "age_months": 2, "gender": "female",
+    "price": 0, "purpose": "adoption",
+    "description": "Three playful rescue kittens ready for adoption. Litter trained and dewormed. Looking for loving indoor homes only. Sterilization support provided later.",
+    "vaccinated": false, "certified": false,
+    "state": "Telangana", "city": "Hyderabad",
+    "seller_name": "Hyderabad Cat Rescue", "seller_phone": "+91 90000 55667",
+    "image": "/pets/cat-2.jpg", "created_at": "2026-12-13T19:30:00"
+  },
+  {
+    "title": "Siamese Cat Male - Blue Point",
+    "category": "cat", "breed": "Siamese", "age_months": 7, "gender": "male",
+    "price": 24000, "purpose": "sale",
+    "description": "Vocal and affectionate blue-point Siamese male. Very social, follows you around the house. Fully vaccinated with TICA paperwork.",
+    "vaccinated": true, "certified": true,
+    "state": "Kerala", "city": "Kochi",
+    "seller_name": "Kerala Feline Friends", "seller_phone": "+91 98470 88990",
+    "image": "/pets/cat-3.jpg", "created_at": "2026-12-11T12:10:00"
+  },
+  {
+    "title": "Maine Coon Kitten - Gentle Giant",
+    "category": "cat", "breed": "Maine Coon", "age_months": 4, "gender": "male",
+    "price": 42000, "purpose": "sale",
+    "description": "Magnificent red-tabby Maine Coon kitten with lynx tips. Large frame, dog-like personality. Both parents imported lines. Serious buyers only.",
+    "vaccinated": true, "certified": true,
+    "state": "Haryana", "city": "Gurugram",
+    "seller_name": "Gurugram Grand Coons", "seller_phone": "+91 98990 13579",
+    "image": "/pets/cat-4.jpg", "created_at": "2026-12-08T15:25:00"
+  },
+  {
+    "title": "African Love Birds Pair - Violet Factor",
+    "category": "bird", "breed": "African Lovebird", "age_months": 10, "gender": "male",
+    "price": 4500, "purpose": "sale",
+    "description": "Beautiful bonded lovebird pair, violet factor mutation. Hand-fed and tame. Comes with pair cage and nesting box. Breeding ready.",
+    "vaccinated": false, "certified": false,
+    "state": "Uttar Pradesh", "city": "Lucknow",
+    "seller_name": "Awadh Bird House", "seller_phone": "+91 94150 24680",
+    "image": "/pets/bird-1.jpg", "created_at": "2026-12-12T10:00:00"
+  },
+  {
+    "title": "Hand-Raised Cockatiel - Whistles Tunes",
+    "category": "bird", "breed": "Cockatiel", "age_months": 6, "gender": "female",
+    "price": 3800, "purpose": "sale",
+    "description": "Adorable lutino cockatiel female, hand-fed since day 10. Steps up on finger, whistles two tunes. Perfect beginner bird. Cage included free.",
+    "vaccinated": false, "certified": false,
+    "state": "Rajasthan", "city": "Jaipur",
+    "seller_name": "Pink City Aviary", "seller_phone": "+91 94140 75319",
+    "image": "/pets/bird-2.jpg", "created_at": "2026-12-10T13:45:00"
+  },
+  {
+    "title": "Talking Green Alexandrine Parrot",
+    "category": "bird", "breed": "Alexandrine Parakeet", "age_months": 14, "gender": "male",
+    "price": 12000, "purpose": "sale",
+    "description": "Healthy Alexandrine parakeet male, says over 15 words clearly. Ring-neck adult coloring developing beautifully. Includes large cage and travel box.",
+    "vaccinated": false, "certified": false,
+    "state": "Madhya Pradesh", "city": "Indore",
+    "seller_name": "Indore Exotics", "seller_phone": "+91 93020 86420",
+    "image": "/pets/bird-3.jpg", "created_at": "2026-12-07T09:50:00"
+  },
+  {
+    "title": "Flowerhorn Cichlid - Kamfa Strain",
+    "category": "fish", "breed": "Flowerhorn", "age_months": 12, "gender": "male",
+    "price": 8000, "purpose": "sale",
+    "description": "Vibrant Kamfa Flowerhorn with huge kok and pearl markings. Very active and responsive, follows hand. Raised on high-protein diet. Tank setup advice included.",
+    "vaccinated": false, "certified": false,
+    "state": "Maharashtra", "city": "Pune",
+    "seller_name": "Pune Aquascapes", "seller_phone": "+91 98230 15973",
+    "image": "/pets/fish-1.jpg", "created_at": "2026-12-09T17:35:00"
+  },
+  {
+    "title": "Betta Pair - Halfmoon Plakat",
+    "category": "fish", "breed": "Betta Splendens", "age_months": 5, "gender": "male",
+    "price": 1200, "purpose": "sale",
+    "description": "Stunning halfmoon plakat betta pair in koi galaxy pattern. Bred locally, strong fins and color. Perfect for small planted tanks. Beginner guide provided.",
+    "vaccinated": false, "certified": false,
+    "state": "Odisha", "city": "Bhubaneswar",
+    "seller_name": "Kalinga Bettas", "seller_phone": "+91 94370 31415",
+    "image": "/pets/fish-2.jpg", "created_at": "2026-12-06T11:05:00"
+  },
+  {
+    "title": "Holland Lop Rabbit - Floppy Ears",
+    "category": "small-pet", "breed": "Holland Lop", "age_months": 4, "gender": "female",
+    "price": 6500, "purpose": "sale",
+    "description": "Cuddly Holland Lop bunny with perfect ear drop. Litter box trained, loves timothy hay and gentle handling. Great apartment pet for families.",
+    "vaccinated": false, "certified": false,
+    "state": "Chandigarh", "city": "Chandigarh",
+    "seller_name": "City Bunnies", "seller_phone": "+91 98780 27182",
+    "image": "/pets/rabbit-1.jpg", "created_at": "2026-12-08T14:15:00"
+  },
+  {
+    "title": "Guinea Pig Pair - Abyssinian",
+    "category": "small-pet", "breed": "Abyssinian Guinea Pig", "age_months": 6, "gender": "male",
+    "price": 3500, "purpose": "sale",
+    "description": "Friendly bonded Abyssinian guinea pig pair with rosette coats. Squeaky and social, hand-tamed. Comes with exercise pen and hideout house.",
+    "vaccinated": false, "certified": false,
+    "state": "Bihar", "city": "Patna",
+    "seller_name": "Patna Pocket Pets", "seller_phone": "+91 94310 16171",
+    "image": "/pets/guineapig-1.jpg", "created_at": "2026-12-05T10:55:00"
+  },
+  {
+    "title": "Corn Snake Hatchling - Amelanistic",
+    "category": "reptile", "breed": "Corn Snake", "age_months": 3, "gender": "female",
+    "price": 9000, "purpose": "sale",
+    "description": "Beautiful amel corn snake hatchling, feeding reliably on frozen thawed pinkies. Calm temperament, ideal first reptile. Full setup guide and record included.",
+    "vaccinated": false, "certified": false,
+    "state": "Goa", "city": "Panaji",
+    "seller_name": "Coastal Herps", "seller_phone": "+91 90210 43568",
+    "image": "/pets/snake-1.jpg", "created_at": "2026-12-04T16:50:00"
+  }
+]

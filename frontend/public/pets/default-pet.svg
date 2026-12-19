@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#FFF4E6"/>
+  <g fill="#FF8A5C">
+    <circle cx="160" cy="120" r="28"/>
+    <path d="M138 100 L130 70 L155 90 Z"/>
+    <path d="M182 100 L190 70 L165 90 Z"/>
+    <circle cx="240" cy="150" r="22"/>
+    <path d="M225 135 L218 112 L238 124 Z"/>
+    <path d="M255 135 L262 112 L242 124 Z"/>
+    <ellipse cx="200" cy="210" rx="75" ry="45"/>
+  </g>
+  <g fill="#5B4636">
+    <circle cx="152" cy="118" r="4"/>
+    <circle cx="168" cy="118" r="4"/>
+    <circle cx="234" cy="148" r="3"/>
+    <circle cx="246" cy="148" r="3"/>
+  </g>
+  <text x="200" y="278" font-family="sans-serif" font-size="16" fill="#B08968" text-anchor="middle">PetBazaar</text>
+</svg>
