@@ -19,7 +19,7 @@ from datetime import datetime, timedelta, timezone
 from functools import wraps
 
 import jwt
-from flask import Flask, g, jsonify, request
+from flask import Flask, g, jsonify, request, send_from_directory
 from flask_cors import CORS
 from werkzeug.security import check_password_hash, generate_password_hash
 
@@ -33,6 +33,10 @@ JAZZCASH_TEST_ENABLED = PAYMENT_MODE == "test"
 
 app = Flask(__name__)
 CORS(app, resources={r"/api/*": {"origins": "*"}})
+FRONTEND_DIST = os.environ.get(
+    "PETBAZAAR_FRONTEND_DIST",
+    os.path.join(BASE_DIR, "frontend-dist"),
+)
 
 
 # ---------------------------------------------------------------- database --
@@ -899,7 +903,20 @@ def complete_test_payment(order_id):
 
 init_db()
 
+
+@app.route("/", defaults={"path": ""})
+@app.route("/<path:path>")
+def serve_frontend(path):
+    if os.path.isdir(FRONTEND_DIST):
+        file_path = os.path.join(FRONTEND_DIST, path)
+        if path and os.path.isfile(file_path):
+            return send_from_directory(FRONTEND_DIST, path)
+        return send_from_directory(FRONTEND_DIST, "index.html")
+    return jsonify({"error": "Frontend build not found"}), 404
+
+
 if __name__ == "__main__":
-    host = os.environ.get("PETBAZAAR_HOST", "127.0.0.1")
+    host = os.environ.get("PETBAZAAR_HOST", "0.0.0.0")
     debug = os.environ.get("FLASK_DEBUG", "").lower() in ("1", "true", "yes")
-    app.run(host=host, port=5000, debug=debug)
+    port = int(os.environ.get("PORT", "5000"))
+    app.run(host=host, port=port, debug=debug)
